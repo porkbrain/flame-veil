@@ -1,0 +1,45 @@
+{
+  "name": "flame-veil",
+  "version": "1.0.0",
+  "description": "A configurable SVG+CSS animated loading stub to put in lieu of loading assets",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://porkbrain.github.io/flame-veil/",
+  "repository": "github:porkbrain/flame-veil",
+  "files": [
+    "core.js",
+    "define.js",
+    "define.d.ts",
+    "flame-veil.css",
+    "flame-veil.js",
+    "flame-veil.d.ts",
+    "preset.js",
+    "preset.d.ts"
+  ],
+  "sideEffects": [
+    "./define.js",
+    "./flame-veil.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./flame-veil.d.ts",
+      "import": "./flame-veil.js"
+    },
+    "./preset": {
+      "types": "./preset.d.ts",
+      "import": "./preset.js"
+    },
+    "./flame-veil.css": "./flame-veil.css",
+    "./define": {
+      "types": "./define.d.ts",
+      "import": "./define.js"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
